@@ -1,0 +1,31 @@
+rank,handle,channel_title,videos_scanned,unique_links_checked,unique_broken_links,broken_rate_pct,affected_video_slots,top_issue,scanned_at
+1,@AlexiBexi,Alex,988,229,34,14.85,50,HTTP 404 Not Found / Gone,2026-12-15
+2,@Dave2D,Dave2D,848,223,24,10.76,24,Blocked non-public or unresolvable host,2026-12-15
+3,@MrBeast,MrBeast,1000,285,15,5.26,16,HTTP 404 Not Found / Gone,2026-12-15
+4,@Jesser,Jesser,1000,256,14,5.47,90,Two URLs glued together without a space,2026-12-15
+5,@MattDAvella,Matt D'Avella,474,231,14,6.06,71,HTTP 404 Not Found / Gone,2026-12-15
+6,@UnboxTherapy,Unbox Therapy,1000,229,14,6.11,17,HTTP 404 Not Found / Gone,2026-12-15
+7,@PeterMcKinnon,Peter McKinnon,869,247,13,5.26,1224,HTTP 404 Not Found / Gone,2026-12-15
+8,@iJustine,iJustine,1000,231,12,5.19,61,HTTP 404 Not Found / Gone,2026-12-15
+9,@JerryRigEverything,JerryRigEverything,1000,224,12,5.36,18,SSL certificate error (browsers may block this page),2026-12-15
+10,@SaraDietschy,Sara Dietschy,750,229,11,4.8,75,HTTP 410 Not Found / Gone,2026-12-15
+11,@KubaKlawiter,Kuba Klawiter,960,225,11,4.89,19,HTTP 404 Not Found / Gone,2026-12-15
+12,@DerTechnikmeister,DerTechnikmeister,1000,223,9,4.04,259,Two URLs glued together without a space,2026-12-15
+13,@MatthewEncina,Matthew Encina,96,229,9,3.93,54,HTTP 410 Not Found / Gone,2026-12-15
+14,@FlossyCarter,Flossy Carter,1000,223,7,3.14,980,HTTP 404 Not Found / Gone,2026-12-15
+15,@JustinTse,Justin Tse,1000,223,7,3.14,22,Product out of stock or discontinued,2026-12-15
+16,@GeraldUndone,Gerald Undone,402,223,7,3.14,8,HTTP 404 Not Found / Gone,2026-12-15
+17,@NateGentile7,Nate Gentile,640,229,7,3.06,7,Two URLs glued together without a space,2026-12-15
+18,@TechBoss,Tech Boss,383,220,6,2.73,877,HTTP 410 Not Found / Gone,2026-12-15
+19,@BeccaFarsace,Becca Farsace,111,229,6,2.62,54,HTTP 404 Not Found / Gone,2026-12-15
+20,@AustinEvans,Austin Evans,1000,226,6,2.65,7,HTTP 404 Not Found / Gone,2026-12-15
+21,@GamersNexus,Gamers Nexus,1000,223,5,2.24,10,Two URLs glued together without a space,2026-12-15
+22,@OptimumTech,optimum,711,224,5,2.23,6,HTTP 404 Not Found / Gone,2026-12-15
+23,@TheTechChap,The Tech Chap,1000,225,5,2.22,6,Two URLs glued together without a space,2026-12-15
+24,@mkbhd,Marques Brownlee,1000,226,4,1.77,4,Product out of stock or discontinued,2026-12-15
+25,@ShortCircuit,ShortCircuit,1000,220,3,1.36,738,HTTP 404 Not Found / Gone,2026-12-15
+26,@TechLinked,TechLinked,1000,220,2,0.91,1194,Soft 404 — page title indicates Not Found,2026-12-15
+27,@LinusTechTips,Linus Tech Tips,1000,221,2,0.9,668,Product out of stock or discontinued,2026-12-15
+28,@Mrwhosetheboss,Mrwhosetheboss,1000,224,2,0.89,465,Product out of stock or discontinued,2026-12-15
+29,@HardwareCanucks,Hardware Canucks,1000,220,2,0.91,2,HTTP 404 Not Found / Gone,2026-12-15
+30,@JayzTwoCents,JayzTwoCents,1000,243,2,0.82,2,HTTP 404 Not Found / Gone,2026-12-15
